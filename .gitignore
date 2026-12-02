@@ -1,0 +1,18 @@
+# Игнорируем файлы сборки и временные папки
+[Bb]in/
+[Oo]bj/
+publish/
+
+# Игнорируем файлы Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Игнорируем файлы ReSharper и других плагинов
+_ReSharper*/
+*.DotSettings.user
+
+# Файлы логов и кэша
+*.log
